@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+
+
+
+{% block content %}
+
+
+
+<div class="auth-box">
+
+
+    <h2 class="text-center mb-4">
+
+        Verify Two Factor Authentication
+
+    </h2>
+
+
+
+
+    <form method="POST">
+
+
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+
+
+        <div class="mb-3">
+
+            <label>
+
+                Enter 6 Digit Authenticator Code
+
+            </label>
+
+
+            <input type="text" name="code" class="form-control" maxlength="6" required>
+
+        </div>
+
+
+
+
+        <button class="btn btn-primary w-100">
+
+            Verify OTP
+
+        </button>
+
+
+
+    </form>
+
+
+</div>
+
+
+
+{% endblock %}

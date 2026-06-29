@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+
+
+
+{% block content %}
+
+
+<div class="dashboard-box">
+
+
+    <h1>
+
+        Welcome {{user.username}}
+
+    </h1>
+
+
+    <hr>
+
+
+    <h4>
+        Account Information
+    </h4>
+
+
+    <p>
+        Email:
+        {{user.email}}
+    </p>
+
+
+    <p class="text-success">
+
+        Authentication Status:
+        Active
+
+    </p>
+
+
+
+    <div class="alert alert-info">
+
+        Your account is protected using:
+
+        <ul>
+
+            <li>Password Hashing</li>
+
+            <li>CSRF Protection</li>
+
+            <li>SQLite Database</li>
+
+            <li>Session Security</li>
+
+            <li>Two Factor Authentication Ready</li>
+
+        </ul>
+
+
+    </div>
+
+
+
+</div>
+
+
+
+{% endblock %}
