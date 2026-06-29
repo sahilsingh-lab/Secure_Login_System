@@ -1,34 +1,34 @@
-# 🔐 Secure Authentication System
+#  Secure Authentication System
 
 A secure web-based authentication system built using **Flask** that provides modern authentication and security features such as password hashing, QR Code based Two-Factor Authentication (2FA), CSRF protection, secure session management, and brute-force attack prevention.
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This project demonstrates the implementation of a secure user authentication system following modern cybersecurity best practices. It allows users to register, log in securely, verify their identity using Google Authenticator, and protects user accounts against common attacks.
 
 ---
 
-## ✨ Features
+##  Features
 
-* 👤 User Registration
-* 🔑 Secure User Login
-* 🔒 Password Hashing
-* 📱 QR Code Based Two-Factor Authentication (Google Authenticator)
-* 🛡️ CSRF Protection
-* 🍪 Secure Session Management
-* 💾 SQLite Database
-* 🔐 Password Strength Validation
-* 🚫 Brute Force Attack Protection
-* 🔒 Account Lock After Multiple Failed Login Attempts
-* 📊 Login Activity Logging
-* 🛡️ Security Headers (XSS & Clickjacking Protection)
-* 🎨 Responsive Bootstrap User Interface
+*  User Registration
+*  Secure User Login
+*  Password Hashing
+*  QR Code Based Two-Factor Authentication (Google Authenticator)
+*  CSRF Protection
+*  Secure Session Management
+*  SQLite Database
+*  Password Strength Validation
+*  Brute Force Attack Protection
+*  Account Lock After Multiple Failed Login Attempts
+*  Login Activity Logging
+*  Security Headers (XSS & Clickjacking Protection)
+*  Responsive Bootstrap User Interface
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 * Python 3
 * Flask
@@ -44,7 +44,7 @@ This project demonstrates the implementation of a secure user authentication sys
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 SecureAuthenticationSystem/
@@ -77,7 +77,7 @@ SecureAuthenticationSystem/
 
 ---
 
-## 🚀 Installation
+##  Installation
 
 ### Clone the Repository
 
@@ -111,7 +111,7 @@ http://127.0.0.1:5000
 
 ---
 
-## 🔒 Security Features
+##  Security Features
 
 ### Password Hashing
 
@@ -149,7 +149,7 @@ The application includes HTTP security headers to reduce common web security ris
 
 ---
 
-## 📋 Future Improvements
+##  Future Improvements
 
 * Email Verification
 * Password Reset via Email
@@ -161,12 +161,12 @@ The application includes HTTP security headers to reduce common web security ris
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Sai Bisht**
 
 ---
 
-## 📄 License
+##  License
 
 This project is created for educational and internship purposes.
